@@ -1,0 +1,6 @@
+{
+  "name": "Time Value of Money Solver",
+  "description": "Clean, responsive Time Value of Money (TVM) calculator for compound interest, loans, and PMT annuities with interactive solving, charts, and amortization schedules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
