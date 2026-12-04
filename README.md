@@ -12,7 +12,7 @@ A clean, responsive Time Value of Money calculator built with React, TypeScript,
 ## Local Development
 
 ```bash
-npm install
+npm install --legacy-peer-deps
 npm run dev
 ```
 
